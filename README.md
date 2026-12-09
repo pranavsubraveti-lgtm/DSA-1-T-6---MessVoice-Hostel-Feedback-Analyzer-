@@ -1,5 +1,5 @@
 # MessVoice - Hostel Feedback Analyzer
-Team 6: Pranav (2620080057, @pranavsubraveti-1gtm), Teammate 2 (2620080010, @username), Teammate 3 (2620030707, @username)
+Team 6: Pranav (2620080057, @pranavsubraveti-1gtm), Teammate 2 (2620080010, @username), Teammate 3 (2620030707, bhanusingh12tha-coder)
 
 ## Abstract
 MessVoice is a system designed for hostel students and mess administrators. It analyzes student feedback to identify recurring issues with food quality, hygiene, and menu variety. It answers questions like: What are the most common complaints this week? Which food items are rated the lowest? This helps the administration make data-driven decisions to improve the mess experience.
