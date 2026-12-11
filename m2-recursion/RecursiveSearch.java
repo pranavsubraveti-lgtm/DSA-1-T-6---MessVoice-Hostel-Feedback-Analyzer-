@@ -1,11 +1,12 @@
-// M2: Recursion - Brute Force Approach (Java)
+// M2: Recursion - Brute Force & Efficient Approach (Java)
 
 import java.util.ArrayList;
+import java.util.LinkedList;
 import java.util.List;
+import java.util.Queue;
 
 public class RecursiveSearch {
 
-    // Simple class to represent a comment and its replies
     static class FeedbackNode {
         String comment;
         List<FeedbackNode> replies;
@@ -16,25 +17,42 @@ public class RecursiveSearch {
         }
     }
 
-    // Recursive Brute Force Search
+    // 1. Brute Force Recursive Approach O(N)
     public static List<String> findKeywordBruteForce(FeedbackNode node, String keyword) {
         List<String> matches = new ArrayList<>();
 
-        // Check current node
         if (node.comment.toLowerCase().contains(keyword.toLowerCase())) {
             matches.add(node.comment);
         }
 
-        // Recursively check all replies
         for (FeedbackNode reply : node.replies) {
             matches.addAll(findKeywordBruteForce(reply, keyword));
         }
+        return matches;
+    }
 
+    // 2. Efficient Iterative Approach using Queue (Breadth-First Search) O(N)
+    // Prevents StackOverflowError on deeply nested comments
+    public static List<String> findKeywordEfficient(FeedbackNode root, String keyword) {
+        List<String> matches = new ArrayList<>();
+        Queue<FeedbackNode> queue = new LinkedList<>();
+        
+        queue.add(root);
+
+        while (!queue.isEmpty()) {
+            FeedbackNode current = queue.poll();
+
+            if (current.comment.toLowerCase().contains(keyword.toLowerCase())) {
+                matches.add(current.comment);
+            }
+
+            // Add all replies to the queue to check next
+            queue.addAll(current.replies);
+        }
         return matches;
     }
 
     public static void main(String[] args) {
-        // Building the nested feedback tree
         FeedbackNode root = new FeedbackNode("The food was bad");
         
         FeedbackNode reply1 = new FeedbackNode("Yes, too oily");
@@ -45,11 +63,10 @@ public class RecursiveSearch {
         root.replies.add(reply1);
         root.replies.add(reply2);
 
-        System.out.println("Searching for 'bad'...");
-        List<String> results = findKeywordBruteForce(root, "bad");
-        
-        for (String r : results) {
-            System.out.println("- " + r);
-        }
+        System.out.println("--- Brute Force (Recursive) ---");
+        System.out.println(findKeywordBruteForce(root, "bad"));
+
+        System.out.println("\n--- Efficient (Iterative Queue) ---");
+        System.out.println(findKeywordEfficient(root, "bad"));
     }
 }
