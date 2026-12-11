@@ -1,11 +1,13 @@
-# M2: Recursion
+# M2: Recursion (Complete)
 
 ## Approach
-We use a recursive Depth-First Search (DFS) to traverse a nested tree of feedback comments and replies. The brute-force approach checks every node one by one.
+We implemented two ways to traverse a nested tree of feedback comments:
+1. **Brute Force:** A recursive Depth-First Search (DFS).
+2. **Efficient:** An iterative Breadth-First Search (BFS) using a Queue. This is more efficient for very deep trees because it prevents `StackOverflowError`.
 
 ## Big-O
-- **Time Complexity:** O(N) where N is the total number of comments in the nested tree.
-- **Space Complexity:** O(D) where D is the maximum depth of the recursion tree (due to the call stack).
+- **Brute Force (DFS):** O(N) time, O(D) space (where D is depth).
+- **Efficient (BFS):** O(N) time, O(W) space (where W is max width of the tree).
 
 ## Why it is correct
-The function checks the current comment for the keyword, then recursively calls itself on every reply. This guarantees every single comment in the tree is checked exactly once.
+Both methods visit every single node (comment) in the tree exactly once, ensuring no feedback is missed. The efficient method just changes *how* it keeps track of the next nodes to visit.
