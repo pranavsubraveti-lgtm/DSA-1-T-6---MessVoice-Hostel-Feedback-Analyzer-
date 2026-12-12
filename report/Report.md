@@ -1,6 +1,6 @@
 # DSA-1 Project Report
 ## MessVoice - Hostel Feedback Analyzer
-**Team 6:** Pranav (2620080057), [Teammate 2 Name] (2620080010), Bhanu Singh (2620030707)
+**Team 6:** Pranav (2620080057), Srujan Kumar (2620080010), Bhanu Singh (2620030707)
 
 ---
 
