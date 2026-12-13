@@ -19,9 +19,10 @@ The `data/` folder contains a Python script (`generator.py`) that automatically 
 ## Progress
 | Week | Target | Status | Done by |
 |------|--------|--------|---------|
-| 1 | Data generator, M1 (Hashing) | Completed | Pranav |
-| 2 | M2 brute force (Recursion) | Completed | Pranav |
-| 3 | M2 complete (Efficient) | Completed | Pranav |
+| 1 | Data generator | Completed | Pranav |
+| 1 | M1 (Hashing) | Completed | Pranav |
+| 2 | M2 brute force (Recursion) | Completed | Bhanu |
+| 3 | M2 complete (Efficient) | Completed | Bhanu |
 | 4 | M3 (Sorting) | Not started | |
 | 5 | M4 (Two Pointers) | Not started | |
 | 6 | M5 (Binary Search) | Not started | |
