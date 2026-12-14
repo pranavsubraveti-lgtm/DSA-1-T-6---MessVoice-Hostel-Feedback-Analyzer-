@@ -1,24 +1,40 @@
 # MessVoice - Hostel Feedback Analyzer
-Team 6: Pranav (2620080057, @pranavsubraveti-1gtm), Teammate 2 (2620080010, @username), Teammate 3 (2620030707, @bhanusingh12tha-coder)
+Team 6, Section [Your Section]
+
+| Member | Roll no | GitHub profile |
+|--------|--------|----------------|
+| Pranav (leader) | 2620080057 | https://github.com/pranavsubraveti-1gtm |
+| Teammate 2 | 2620080010 | https://github.com/[username] |
+| Bhanu Singh | 2620030707 | https://github.com/bhanusingh12tha-coder |
 
 ## Abstract
-MessVoice is an integrated data analysis system designed for hostel students and mess administrators. The primary goal is to replace slow, manual complaint handling with a fast, algorithmic approach. 
+MessVoice is a hostel mess feedback analysis system for students and administrators. It answers questions like: What are the most common complaints this week? Which food items are rated the lowest? Full abstract: Abstract.docx
 
-The system processes raw student feedback to identify recurring issues with food quality, hygiene, and menu variety. It answers critical questions for the administration, such as: *What are the most common complaints this week? Which food items are rated the lowest?* By using Data Structures and Algorithms (like hashing for duplicate detection, sorting for ranking, and graphs for finding related issues), MessVoice transforms messy text reviews into actionable, data-driven decisions to improve the hostel dining experience.
+## Folders
+- `data/` — data generator
+- `m1-hashing/` — Module 1 (CO1)
+- `m2-recursion/` — Module 2 (CO2)
+- `m3-technique/` — M3
+- `m4-technique/` — M4
+- `m5-binary-search/` — M5
+- `m6-technique/` — M6
+- `integration/` — final combined program
+- `report/` — final report
 
 ## How to run
-Currently, the core logic for each milestone can be run individually using Java:
-1. Navigate to the specific milestone folder (e.g., `m1-hashing`).
-2. Compile the Java file: `javac DuplicateChecker.java`
-3. Run the file: `java DuplicateChecker`
-*(Integration instructions will be added in Week 8).*
+Requirements: Java 11
+- Module 1: `javac DuplicateChecker.java` then `java DuplicateChecker`
+- Module 2: `javac RecursiveSearch.java` then `java RecursiveSearch`
 
-## Data
-The `data/` folder contains a Python script (`generator.py`) that automatically generates 100 mock feedback records. This is used to test the efficiency of our algorithms. The data includes Feedback IDs, Hostel Blocks, Food Items, Ratings (1-5), and specific Complaints.
+## Module status
+| Module | Technique | Brute force | Efficient | Tests | Matches worked example |
+|--------|-----------|-------------|-----------|-------|----------------------|
+| M1 | Counting and hashing | Yes | Yes | Yes | Yes |
+| M2 | Recursion / backtracking / memoisation | Yes | Yes | Yes | Yes |
 
 ## Progress
 | Week | Target | Status | Done by |
-|------|--------|--------|---------|
+|-------|--------|--------|---------|
 | 1 | Data generator | Completed | Pranav |
 | 1 | M1 (Hashing) | Completed | Pranav |
 | 2 | M2 brute force (Recursion) | Completed | Bhanu |
