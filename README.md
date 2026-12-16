@@ -4,7 +4,7 @@ Team 6, Section [Your Section]
 | Member | Roll no | GitHub profile |
 |--------|--------|----------------|
 | Pranav | 2620080057 | https://github.com/pranavsubraveti-1gtm |
-| Srujan Kumar | 2620080010 | https://github.com/[username] |
+| Srujan Kumar | 2620080010 | https://github.com/upputurisrujankumar |
 | Bhanu Singh | 2620030707 | https://github.com/bhanusingh12tha-coder |
 
 ## Abstract
